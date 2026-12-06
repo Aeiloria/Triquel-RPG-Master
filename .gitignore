@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Editor / Agent local state
+.antigravity/
+.agents/
+.vscode/
+
+# OS & logs
+.DS_Store
+*.log

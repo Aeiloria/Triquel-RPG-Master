@@ -36,6 +36,7 @@ interface QuestCardProps {
   onCompleteQuest?: (questId: string) => void;
   isJournalView?: boolean;
   onUpdateNotes?: (questId: string, notes: string) => void;
+  onOpenNotesPanel?: (quest: Quest) => void;
 }
 
 export const difficultyBadgeColor: Record<QuestDifficulty, { badge: string; text: string; ring: string }> = {
@@ -102,6 +103,7 @@ export const QuestCard: React.FC<QuestCardProps> = ({
   onCompleteQuest,
   isJournalView = false,
   onUpdateNotes,
+  onOpenNotesPanel,
 }) => {
   const [copied, setCopied] = useState(false);
   const [isHovered, setIsHovered] = useState(false);
